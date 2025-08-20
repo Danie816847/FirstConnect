@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Connect Edge | Premium Engagement Solutions</title>
+    <meta name="description" content="First Connect Edge provides human-centered engagement systems for African startups and SMEs. We drive growth through customer experience, HR solutions, and community building.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="First Connect Edge | Premium Engagement Solutions">
+    <meta property="og:description" content="Human-centered engagement systems for retention, growth, and business success.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://firstconnectedge.com">
+    <meta property="og:image" content="https://firstconnectedge.com/images/social-preview.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-blue: #007BFF;
+            --blue-dark: #0056b3;
+            --blue-light: #e6f0ff;
+            --black: #000000;
+            --white: #FFFFFF;
+            --gray-light: #f8f9fa;
+            --gray-medium: #e9ecef;
+            --gray-dark: #6c757d;
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--blue-dark) 100%);
+            color: var(--white);
+            padding: 120px 0;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            opacity: 0.15;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .btn-primary {
+            background-color: var(--white);
+            color: var(--primary-blue);
+            border: 2px solid var(--white);
+        }
+        
+        .btn-primary:hover {
+            background-color: transparent;
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+        
+        .btn-outline-white {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+        
+        .btn-outline-white:hover {
+            background-color: var(--white);
+            color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            position: relative;
+            padding-bottom: 1rem;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--blue-dark));
+        }
+        
+        .card {
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .feature-list i {
+            color: var(--primary-blue);
+            margin-right: 1rem;
+            margin-top: 3px;
+        }
+        
+        .industry-card {
+            text-align: center;
+            padding: 2rem 1rem;
+            border-radius: 8px;
+            transition: var(--transition);
+            border: 1px solid var(--gray-medium);
+        }
+        
+        .industry-card:hover {
+            background-color: var(--blue-light);
+            border-color: var(--primary-blue);
+            transform: translateY(-5px);
+        }
+        
+        .industry-icon {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+        
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--primary-blue);
+            opacity: 0.1;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            margin-top: 1.5rem;
+        }
+        
+        .testimonial-author img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+        
+        .newsletter-form {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .form-control {
+            padding: 0.8rem 1rem;
+            border-radius: 50px;
+        }
+        
+        footer {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-blue);
+            padding-left: 5px;
+        }
+        
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 0.5rem;
+            transition: var(--transition);
+        }
+        
+        .social-icon:hover {
+            background-color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+        
+        .navbar {
+            background-color: var(--black) !important;
+            padding: 1rem 0;
+        }
+        
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .navbar-brand span {
+            color: var(--primary-blue);
+        }
+        
+        .nav-link {
+            color: var(--white) !important;
+            font-weight: 500;
+            padding: 0.5rem 1rem !important;
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 1rem;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-blue);
+            transition: var(--transition);
+        }
+        
+        .nav-link:hover::after {
+            width: calc(100% - 2rem);
+        }
+        
+        .navbar-toggler {
+            border: none;
+            color: var(--white) !important;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transition: opacity 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">First Connect <span>Edge</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="industries.html">Industries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1>Your Growth. Our Strategy. Seamless Engagement for Every Business.</h1>
+                    <p>At First Connect Edge, we build human-centered systems for retention, growth, and business success across Africa's vibrant startup and SME ecosystem.</p>
+                    <div class="d-flex gap-3">
+                        <a href="services.html" class="btn btn-primary">Explore Services</a>
+                        <a href="contact.html" class="btn btn-outline-white">Let's Talk</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="section-title fade-in">
+                <h2>What We Do</h2>
+                <p class="lead">We transform business engagement through innovative, people-first solutions</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4 fade-in">
+                    <div class="card p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>Customer Engagement</h3>
+                        <p>We design omnichannel customer experiences that drive satisfaction, loyalty, and retention. Our strategies integrate seamlessly with your existing workflows.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 fade-in">
+                    <div class="card p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Employee Empowerment</h3>
+                        <p>We build HR systems that attract, develop, and retain top talent. From onboarding to leadership development, we create engaged, high-performing teams.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 fade-in">
+                    <div class="card p-4">
+                        <div class="card-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Community Building</h3>
+                        <p>We help you cultivate vibrant brand communities through strategic engagement, feedback loops, and loyalty programs that turn users into advocates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 fade-in">
+                    <h2>Why Choose First Connect Edge</h2>
+                    <p class="lead">With deep African market expertise and a people-first approach, we deliver engagement solutions that drive real business results.</p>
+                    <p>Founded in Lagos and serving clients across the continent, we understand the unique challenges and opportunities of African businesses. Our hybrid local-global perspective ensures solutions that are both culturally relevant and globally competitive.</p>
+                </div>
+                
+                <div class="col-lg-6 fade-in">
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h5 class="mb-1">Scalable Systems</h5>
+                                <p class="mb-0">Solutions designed to grow with your business, from startup to enterprise.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h5 class="mb-1">People-First Delivery</h5>
+                                <p class="mb-0">We prioritize human connections in every solution we design.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h5 class="mb-1">Data-Driven Results</h5>
+                                <p class="mb-0">Metrics-focused approach ensures measurable impact on your business.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h5 class="mb-1">African Expertise</h5>
+                                <p class="mb-0">Deep understanding of local markets with global best practices.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h5 class="mb-1">Flexible Engagement</h5>
+                                <p class="mb-0">Custom solutions tailored to your specific needs and budget.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h5 class="mb-1">Proven Methodologies</h5>
+                                <p class="mb-0">Battle-tested frameworks refined across 100+ African businesses.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="section-title fade-in">
+                <h2>Industries We Serve</h2>
+                <p class="lead">Tailored engagement solutions for diverse sectors</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h5>Startups</h5>
+                        <p class="small">Structure, support and strategy for high-growth ventures</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <h5>E-commerce</h5>
+                        <p class="small">Omnichannel CX and feedback systems for retailers</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h5>Fintech</h5>
+                        <p class="small">Compliant support and retention strategies</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h5>Health</h5>
+                        <p class="small">Patient relationship and community building</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h5>SaaS</h5>
+                        <p class="small">Onboarding journeys and helpdesk solutions</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h5>Logistics</h5>
+                        <p class="small">Support automation and agent training</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h5>Retail</h5>
+                        <p class="small">Loyalty programs and in-store experience</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="industry-card">
+                        <div class="industry-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h5>B2B</h5>
+                        <p class="small">Enterprise engagement strategies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="section-title fade-in">
+                <h2>Client Success Stories</h2>
+                <p class="lead">Don't just take our word for it</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4 fade-in">
+                    <div class="testimonial-card">
+                        <p>"First Connect Edge transformed our customer support operations. Their omnichannel solution reduced response times by 60% while improving satisfaction scores."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Amina Yusuf">
+                            <div>
+                                <h6 class="mb-0">Amina Yusuf</h6>
+                                <small>CEO, RetailTech Africa</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 fade-in">
+                    <div class="testimonial-card">
+                        <p>"Our employee retention increased by 40% after implementing their HR engagement framework. Truly transformative for our growing startup."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Tunde Okafor">
+                            <div>
+                                <h6 class="mb-0">Tunde Okafor</h6>
+                                <small>Founder, PayAfrika</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 fade-in">
+                    <div class="testimonial-card">
+                        <p>"The community building strategies helped us triple our active user base in 6 months. First Connect Edge understands African digital ecosystems."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ngozi Chukwu">
+                            <div>
+                                <h6 class="mb-0">Ngozi Chukwu</h6>
+                                <small>CMO, HealthTrack NG</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center fade-in">
+                    <h2>Join Our Community</h2>
+                    <p class="lead mb-4">Subscribe to receive insights on engagement strategies and business growth in Africa</p>
+                    
+                    <div class="newsletter-form fade-in">
+                        <form id="newsletterForm" class="row g-2">
+                            <div class="col-md-8">
+                                <input type="email" class="form-control" placeholder="Your email address" required>
+                            </div>
+                            <div class="col-md-4">
+                                <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-4">First Connect Edge</h5>
+                    <p>We build human-centered systems for retention, growth, and business success across Africa and beyond.</p>
+                    <div class="mt-4">
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="services.html">Services</a></li>
+                        <li class="mb-2"><a href="industries.html">Industries</a></li>
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="text-white mb-4">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="services.html">Customer Engagement</a></li>
+                        <li class="mb-2"><a href="services.html">Employee Solutions</a></li>
+                        <li class="mb-2"><a href="services.html">Community Building</a></li>
+                        <li class="mb-2"><a href="services.html">BPO Services</a></li>
+                        <li class="mb-2"><a href="services.html">Training Programs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="text-white mb-4">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> All States across Nigeria</li>
+                        <li class="mb-2"><i class="fas fa-phone-alt me-2"></i> +2347084697150</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> Admin@firstconnectedge.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4 bg-secondary">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 First Connect Edge. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Powered by People. Driven by Results.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form submission
+        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing! You will receive our next newsletter.');
+            this.reset();
+        });
+        
+        // Fade-in animation on scroll
+        function checkVisibility() {
+            const elements = document.querySelectorAll('.fade-in');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkVisibility);
+        window.addEventListener('load', checkVisibility);
+        
+        // Sticky navbar background
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
